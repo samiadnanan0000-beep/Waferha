@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">وفّرها</string>
+    <string name="offline_badge">يعمل بدون إنترنت بالكامل</string>
+</resources>
